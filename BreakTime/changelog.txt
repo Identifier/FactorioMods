@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.4
+Date: 2026-12-20
+  Changes:
+    - Updated for Factorio 2.1.
+    - Thanks to enragedbaldrick for the contribution of updating Break Time for Factorio 2.1.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.3
 Date: 2025-01-03
   Changes:
